@@ -1,0 +1,10 @@
+.git
+.github
+.creds
+.env
+*.env
+.Env
+examples
+Dockerfile
+.dockerignore
+README.md
